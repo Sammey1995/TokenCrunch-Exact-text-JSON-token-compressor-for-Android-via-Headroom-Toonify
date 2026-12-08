@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TokenCrunch app manifest.
+     No INTERNET permission on purpose: the app works fully offline
+     (the tiktoken rank table ships in assets), so Android itself
+     guarantees it cannot phone home. Storage goes through the Storage
+     Access Framework pickers, so no broad storage permission either. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.samuelfalk.compressor"
+    android:versionCode="13"
+    android:versionName="1.12">
+
+    <uses-sdk
+        android:minSdkVersion="29"
+        android:targetSdkVersion="35" />
+
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:label="TokenCrunch"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@android:style/Theme.Material"
+        android:extractNativeLibs="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".LicensesActivity"
+            android:exported="false" />
+
+        <service
+            android:name=".BatchService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+    </application>
+</manifest>

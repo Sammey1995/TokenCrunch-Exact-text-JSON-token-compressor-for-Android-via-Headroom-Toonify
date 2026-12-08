@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher background color. TokenCrunch v1.12 (Dec 7, 2026): the
+     adaptive icon's background is the hamster artwork's own backdrop
+     gold (#EDB743, sampled from the picked source image), so the
+     foreground art blends seamlessly into the background layer
+     whatever mask the launcher applies. Through v1.11 this was solid
+     blue #1565C0 behind the old white vector foreground. -->
+<resources>
+    <color name="ic_bg">#EDB743</color>
+</resources>

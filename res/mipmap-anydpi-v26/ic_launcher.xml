@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive launcher icon. TokenCrunch v1.12 (Dec 7, 2026): Samuel's
+     picked hamster artwork ships as a raster foreground
+     (@drawable/ic_fg — a PNG in drawable-nodpi, so no density scaling
+     distorts it) over the artwork's own backdrop gold (@color/ic_bg).
+     The artwork is inset into the adaptive-icon safe zone when the
+     PNG was generated, so the hamster stays whole and centered under
+     any launcher mask. Through v1.11 the foreground was a white
+     vector glyph (three stacked bars narrowing downward) on blue. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_bg"/>
+    <foreground android:drawable="@drawable/ic_fg"/>
+</adaptive-icon>
