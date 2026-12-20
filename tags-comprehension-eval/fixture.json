@@ -1,0 +1,79 @@
+{
+ "forms": {
+  "toon-tags": "logs[40]{id,name,ms,error,note,@v2}:\n  @tags {\"error\":[0,5,6,8,8,0,5,6,8,8,0,5,6,8,8,0,5,6,8,8,0,5,6,8,8,0,5,6,8,8,0,5,6,8,8,0,5,6,8,8],\"note\":[7,8,8,8,8,8,8,8,7,8,8,8,8,8,8,8,7,8,8,8,8,8,8,8,7,8,8,8,8,8,8,8,7,8,8,8,8,8,8,8]}\n  0,svc-0,0,E0,\"\"\"42\"\"\"\n  1,svc-1,7,null,\n  2,svc-2,14,\"\"\"\"\"\",\n  3,svc-3,21,,\n  4,svc-4,28,,\n  5,svc-5,35,E5,\n  6,svc-6,42,null,\n  7,svc-7,49,\"\"\"\"\"\",\n  8,svc-8,56,,\"\"\"42\"\"\"\n  9,svc-9,63,,\n  10,svc-10,70,E10,\n  11,svc-11,77,null,\n  12,svc-12,84,\"\"\"\"\"\",\n  13,svc-13,1,,\n  14,svc-14,8,,\n  15,svc-15,15,E15,\n  16,svc-16,22,null,\"\"\"42\"\"\"\n  17,svc-17,29,\"\"\"\"\"\",\n  18,svc-18,36,,\n  19,svc-19,43,,\n  20,svc-20,50,E20,\n  21,svc-21,57,null,\n  22,svc-22,64,\"\"\"\"\"\",\n  23,svc-23,71,,\n  24,svc-24,78,,\"\"\"42\"\"\"\n  25,svc-25,85,E25,\n  26,svc-26,2,null,\n  27,svc-27,9,\"\"\"\"\"\",\n  28,svc-28,16,,\n  29,svc-29,23,,\n  30,svc-30,30,E30,\n  31,svc-31,37,null,\n  32,svc-32,44,\"\"\"\"\"\",\"\"\"42\"\"\"\n  33,svc-33,51,,\n  34,svc-34,58,,\n  35,svc-35,65,E35,\n  36,svc-36,72,null,\n  37,svc-37,79,\"\"\"\"\"\",\n  38,svc-38,86,,\n  39,svc-39,3,,",
+  "inline-sentinel": "logs[40]{id,name,ms,error,note}:  # ABSENT = key not present; NULL = null; \"\" = empty string\n  0,\"svc-0\",0,\"E0\",\"42\"\n  1,\"svc-1\",7,NULL,ABSENT\n  2,\"svc-2\",14,\"\",ABSENT\n  3,\"svc-3\",21,ABSENT,ABSENT\n  4,\"svc-4\",28,ABSENT,ABSENT\n  5,\"svc-5\",35,\"E5\",ABSENT\n  6,\"svc-6\",42,NULL,ABSENT\n  7,\"svc-7\",49,\"\",ABSENT\n  8,\"svc-8\",56,ABSENT,\"42\"\n  9,\"svc-9\",63,ABSENT,ABSENT\n  10,\"svc-10\",70,\"E10\",ABSENT\n  11,\"svc-11\",77,NULL,ABSENT\n  12,\"svc-12\",84,\"\",ABSENT\n  13,\"svc-13\",1,ABSENT,ABSENT\n  14,\"svc-14\",8,ABSENT,ABSENT\n  15,\"svc-15\",15,\"E15\",ABSENT\n  16,\"svc-16\",22,NULL,\"42\"\n  17,\"svc-17\",29,\"\",ABSENT\n  18,\"svc-18\",36,ABSENT,ABSENT\n  19,\"svc-19\",43,ABSENT,ABSENT\n  20,\"svc-20\",50,\"E20\",ABSENT\n  21,\"svc-21\",57,NULL,ABSENT\n  22,\"svc-22\",64,\"\",ABSENT\n  23,\"svc-23\",71,ABSENT,ABSENT\n  24,\"svc-24\",78,ABSENT,\"42\"\n  25,\"svc-25\",85,\"E25\",ABSENT\n  26,\"svc-26\",2,NULL,ABSENT\n  27,\"svc-27\",9,\"\",ABSENT\n  28,\"svc-28\",16,ABSENT,ABSENT\n  29,\"svc-29\",23,ABSENT,ABSENT\n  30,\"svc-30\",30,\"E30\",ABSENT\n  31,\"svc-31\",37,NULL,ABSENT\n  32,\"svc-32\",44,\"\",\"42\"\n  33,\"svc-33\",51,ABSENT,ABSENT\n  34,\"svc-34\",58,ABSENT,ABSENT\n  35,\"svc-35\",65,\"E35\",ABSENT\n  36,\"svc-36\",72,NULL,ABSENT\n  37,\"svc-37\",79,\"\",ABSENT\n  38,\"svc-38\",86,ABSENT,ABSENT\n  39,\"svc-39\",3,ABSENT,ABSENT",
+  "json-control": "{\n \"logs\": [\n  {\n   \"id\": 0,\n   \"name\": \"svc-0\",\n   \"ms\": 0,\n   \"error\": \"E0\",\n   \"note\": \"42\"\n  },\n  {\n   \"id\": 1,\n   \"name\": \"svc-1\",\n   \"ms\": 7,\n   \"error\": null\n  },\n  {\n   \"id\": 2,\n   \"name\": \"svc-2\",\n   \"ms\": 14,\n   \"error\": \"\"\n  },\n  {\n   \"id\": 3,\n   \"name\": \"svc-3\",\n   \"ms\": 21\n  },\n  {\n   \"id\": 4,\n   \"name\": \"svc-4\",\n   \"ms\": 28\n  },\n  {\n   \"id\": 5,\n   \"name\": \"svc-5\",\n   \"ms\": 35,\n   \"error\": \"E5\"\n  },\n  {\n   \"id\": 6,\n   \"name\": \"svc-6\",\n   \"ms\": 42,\n   \"error\": null\n  },\n  {\n   \"id\": 7,\n   \"name\": \"svc-7\",\n   \"ms\": 49,\n   \"error\": \"\"\n  },\n  {\n   \"id\": 8,\n   \"name\": \"svc-8\",\n   \"ms\": 56,\n   \"note\": \"42\"\n  },\n  {\n   \"id\": 9,\n   \"name\": \"svc-9\",\n   \"ms\": 63\n  },\n  {\n   \"id\": 10,\n   \"name\": \"svc-10\",\n   \"ms\": 70,\n   \"error\": \"E10\"\n  },\n  {\n   \"id\": 11,\n   \"name\": \"svc-11\",\n   \"ms\": 77,\n   \"error\": null\n  },\n  {\n   \"id\": 12,\n   \"name\": \"svc-12\",\n   \"ms\": 84,\n   \"error\": \"\"\n  },\n  {\n   \"id\": 13,\n   \"name\": \"svc-13\",\n   \"ms\": 1\n  },\n  {\n   \"id\": 14,\n   \"name\": \"svc-14\",\n   \"ms\": 8\n  },\n  {\n   \"id\": 15,\n   \"name\": \"svc-15\",\n   \"ms\": 15,\n   \"error\": \"E15\"\n  },\n  {\n   \"id\": 16,\n   \"name\": \"svc-16\",\n   \"ms\": 22,\n   \"error\": null,\n   \"note\": \"42\"\n  },\n  {\n   \"id\": 17,\n   \"name\": \"svc-17\",\n   \"ms\": 29,\n   \"error\": \"\"\n  },\n  {\n   \"id\": 18,\n   \"name\": \"svc-18\",\n   \"ms\": 36\n  },\n  {\n   \"id\": 19,\n   \"name\": \"svc-19\",\n   \"ms\": 43\n  },\n  {\n   \"id\": 20,\n   \"name\": \"svc-20\",\n   \"ms\": 50,\n   \"error\": \"E20\"\n  },\n  {\n   \"id\": 21,\n   \"name\": \"svc-21\",\n   \"ms\": 57,\n   \"error\": null\n  },\n  {\n   \"id\": 22,\n   \"name\": \"svc-22\",\n   \"ms\": 64,\n   \"error\": \"\"\n  },\n  {\n   \"id\": 23,\n   \"name\": \"svc-23\",\n   \"ms\": 71\n  },\n  {\n   \"id\": 24,\n   \"name\": \"svc-24\",\n   \"ms\": 78,\n   \"note\": \"42\"\n  },\n  {\n   \"id\": 25,\n   \"name\": \"svc-25\",\n   \"ms\": 85,\n   \"error\": \"E25\"\n  },\n  {\n   \"id\": 26,\n   \"name\": \"svc-26\",\n   \"ms\": 2,\n   \"error\": null\n  },\n  {\n   \"id\": 27,\n   \"name\": \"svc-27\",\n   \"ms\": 9,\n   \"error\": \"\"\n  },\n  {\n   \"id\": 28,\n   \"name\": \"svc-28\",\n   \"ms\": 16\n  },\n  {\n   \"id\": 29,\n   \"name\": \"svc-29\",\n   \"ms\": 23\n  },\n  {\n   \"id\": 30,\n   \"name\": \"svc-30\",\n   \"ms\": 30,\n   \"error\": \"E30\"\n  },\n  {\n   \"id\": 31,\n   \"name\": \"svc-31\",\n   \"ms\": 37,\n   \"error\": null\n  },\n  {\n   \"id\": 32,\n   \"name\": \"svc-32\",\n   \"ms\": 44,\n   \"error\": \"\",\n   \"note\": \"42\"\n  },\n  {\n   \"id\": 33,\n   \"name\": \"svc-33\",\n   \"ms\": 51\n  },\n  {\n   \"id\": 34,\n   \"name\": \"svc-34\",\n   \"ms\": 58\n  },\n  {\n   \"id\": 35,\n   \"name\": \"svc-35\",\n   \"ms\": 65,\n   \"error\": \"E35\"\n  },\n  {\n   \"id\": 36,\n   \"name\": \"svc-36\",\n   \"ms\": 72,\n   \"error\": null\n  },\n  {\n   \"id\": 37,\n   \"name\": \"svc-37\",\n   \"ms\": 79,\n   \"error\": \"\"\n  },\n  {\n   \"id\": 38,\n   \"name\": \"svc-38\",\n   \"ms\": 86\n  },\n  {\n   \"id\": 39,\n   \"name\": \"svc-39\",\n   \"ms\": 3\n  }\n ]\n}"
+ },
+ "questions": [
+  {
+   "id": "absent-ids",
+   "q": "List the id values where the error key is ABSENT (not present at all). Answer as a JSON array of integers only.",
+   "answer": [
+    3,
+    4,
+    8,
+    9,
+    13,
+    14,
+    18,
+    19,
+    23,
+    24,
+    28,
+    29,
+    33,
+    34,
+    38,
+    39
+   ]
+  },
+  {
+   "id": "null-ids",
+   "q": "List the id values where error is present and null. JSON array only.",
+   "answer": [
+    1,
+    6,
+    11,
+    16,
+    21,
+    26,
+    31,
+    36
+   ]
+  },
+  {
+   "id": "empty-ids",
+   "q": "List the id values where error is present and an empty string. JSON array only.",
+   "answer": [
+    2,
+    7,
+    12,
+    17,
+    22,
+    27,
+    32,
+    37
+   ]
+  },
+  {
+   "id": "row-3",
+   "q": "Give row id 3 exactly as a JSON object, omitting absent keys. JSON object only.",
+   "answer": {
+    "id": 3,
+    "name": "svc-3",
+    "ms": 21
+   }
+  },
+  {
+   "id": "note-type",
+   "q": "For id 8, is note a string or a number? Answer with the JSON string \"string\" or \"number\" only.",
+   "answer": "string"
+  },
+  {
+   "id": "count-errors",
+   "q": "How many rows have a non-empty error string? JSON integer only.",
+   "answer": 8
+  }
+ ],
+ "note": "Run each form x question on a seat fresh; score with score.py. Absent/null/empty confusion is the failure being measured."
+}

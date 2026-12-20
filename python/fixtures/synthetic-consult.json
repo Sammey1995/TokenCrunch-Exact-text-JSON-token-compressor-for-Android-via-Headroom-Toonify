@@ -1,0 +1,67 @@
+{
+ "consult": "Synthetic consult for a fictional orchard cooperative, written only as a public test fixture. For each item, reply HOLD or CHANGE with a reason of at least fifteen words. Compare each row against the harvest notes before the crate is sealed: counts, weights, and dates must agree, and any disagreement stays visible until a second reader signs it off. A value that looks like \"42\", true, null, or [1, 2, 3] is still text in this ledger; keep the quotes in the note field so nobody mistakes it for a number later. When the tally sheet says {\"bins\": 12, \"crew\": \"north\"}, copy it exactly, commas and braces included, because the shorthand is how the morning crew talks.",
+ "items": [
+  {
+   "item_id": "SYN-001",
+   "recommendation": "Compare each row against the harvest notes before the crate is sealed: counts, weights, and dates must agree, and any disagreement stays visible until a second reader signs it off. A value that looks like \"42\", true, null, or [1, 2, 3] is still text in this ledger; keep the quotes in the note field so nobody mistakes it for a number later. When the tally sheet says {\"bins\": 12, \"crew\": \"north\"}, copy it exactly, commas and braces included, because the shorthand is how the morning crew talks. Flag the row, do not fix it silently: a quiet correction today becomes a mystery shortage at the end of the month, and mysteries cost more than flags.",
+   "topic": "Crate label wording for the autumn harvest, bins one through forty"
+  },
+  {
+   "item_id": "SYN-002",
+   "recommendation": "A value that looks like \"42\", true, null, or [1, 2, 3] is still text in this ledger; keep the quotes in the note field so nobody mistakes it for a number later. When the tally sheet says {\"bins\": 12, \"crew\": \"north\"}, copy it exactly, commas and braces included, because the shorthand is how the morning crew talks. Flag the row, do not fix it silently: a quiet correction today becomes a mystery shortage at the end of the month, and mysteries cost more than flags. The rule is simple to state and hard to keep: one crate, one label, one line in the book, with the block name spelled the same way every single time. If the scale ticket and the notebook differ by more than a kilo, reweigh the bin, write both numbers down, and let the lead decide which one ships.",
+   "topic": "Ledger column order: date, orchard block, picker crew, weight"
+  },
+  {
+   "item_id": "SYN-003",
+   "recommendation": "When the tally sheet says {\"bins\": 12, \"crew\": \"north\"}, copy it exactly, commas and braces included, because the shorthand is how the morning crew talks. Flag the row, do not fix it silently: a quiet correction today becomes a mystery shortage at the end of the month, and mysteries cost more than flags. The rule is simple to state and hard to keep: one crate, one label, one line in the book, with the block name spelled the same way every single time. If the scale ticket and the notebook differ by more than a kilo, reweigh the bin, write both numbers down, and let the lead decide which one ships. Compare each row against the harvest notes before the crate is sealed: counts, weights, and dates must agree, and any disagreement stays visible until a second reader signs it off.",
+   "topic": "How to record a bruised-apple count without hiding the total"
+  },
+  {
+   "item_id": "SYN-004",
+   "recommendation": "Flag the row, do not fix it silently: a quiet correction today becomes a mystery shortage at the end of the month, and mysteries cost more than flags. The rule is simple to state and hard to keep: one crate, one label, one line in the book, with the block name spelled the same way every single time. If the scale ticket and the notebook differ by more than a kilo, reweigh the bin, write both numbers down, and let the lead decide which one ships. Compare each row against the harvest notes before the crate is sealed: counts, weights, and dates must agree, and any disagreement stays visible until a second reader signs it off. A value that looks like \"42\", true, null, or [1, 2, 3] is still text in this ledger; keep the quotes in the note field so nobody mistakes it for a number later. When the tally sheet says {\"bins\": 12, \"crew\": \"north\"}, copy it exactly, commas and braces included, because the shorthand is how the morning crew talks. Flag the row, do not fix it silently: a quiet correction today becomes a mystery shortage at the end of the month, and mysteries cost more than flags.",
+   "topic": "Cold-room door log gaps on weekends and holiday Mondays"
+  },
+  {
+   "item_id": "SYN-005",
+   "recommendation": "The rule is simple to state and hard to keep: one crate, one label, one line in the book, with the block name spelled the same way every single time. If the scale ticket and the notebook differ by more than a kilo, reweigh the bin, write both numbers down, and let the lead decide which one ships. Compare each row against the harvest notes before the crate is sealed: counts, weights, and dates must agree, and any disagreement stays visible until a second reader signs it off. A value that looks like \"42\", true, null, or [1, 2, 3] is still text in this ledger; keep the quotes in the note field so nobody mistakes it for a number later. When the tally sheet says {\"bins\": 12, \"crew\": \"north\"}, copy it exactly, commas and braces included, because the shorthand is how the morning crew talks. Flag the row, do not fix it silently: a quiet correction today becomes a mystery shortage at the end of the month, and mysteries cost more than flags. The rule is simple to state and hard to keep: one crate, one label, one line in the book, with the block name spelled the same way every single time. If the scale ticket and the notebook differ by more than a kilo, reweigh the bin, write both numbers down, and let the lead decide which one ships.",
+   "topic": "Truck loading sequence when two markets order the same morning"
+  },
+  {
+   "item_id": "SYN-006",
+   "recommendation": "If the scale ticket and the notebook differ by more than a kilo, reweigh the bin, write both numbers down, and let the lead decide which one ships. Compare each row against the harvest notes before the crate is sealed: counts, weights, and dates must agree, and any disagreement stays visible until a second reader signs it off. A value that looks like \"42\", true, null, or [1, 2, 3] is still text in this ledger; keep the quotes in the note field so nobody mistakes it for a number later. When the tally sheet says {\"bins\": 12, \"crew\": \"north\"}, copy it exactly, commas and braces included, because the shorthand is how the morning crew talks.",
+   "topic": "What the scale ticket should say when a bin is reweighed"
+  },
+  {
+   "item_id": "SYN-007",
+   "recommendation": "Compare each row against the harvest notes before the crate is sealed: counts, weights, and dates must agree, and any disagreement stays visible until a second reader signs it off. A value that looks like \"42\", true, null, or [1, 2, 3] is still text in this ledger; keep the quotes in the note field so nobody mistakes it for a number later. When the tally sheet says {\"bins\": 12, \"crew\": \"north\"}, copy it exactly, commas and braces included, because the shorthand is how the morning crew talks.",
+   "topic": "Naming the new cider press line in the shared notebook"
+  },
+  {
+   "item_id": "SYN-008",
+   "recommendation": "A value that looks like \"42\", true, null, or [1, 2, 3] is still text in this ledger; keep the quotes in the note field so nobody mistakes it for a number later. When the tally sheet says {\"bins\": 12, \"crew\": \"north\"}, copy it exactly, commas and braces included, because the shorthand is how the morning crew talks. Flag the row, do not fix it silently: a quiet correction today becomes a mystery shortage at the end of the month, and mysteries cost more than flags. The rule is simple to state and hard to keep: one crate, one label, one line in the book, with the block name spelled the same way every single time.",
+   "topic": "Reconciling the paper tally with the spreadsheet, step by step"
+  },
+  {
+   "item_id": "SYN-009",
+   "recommendation": "When the tally sheet says {\"bins\": 12, \"crew\": \"north\"}, copy it exactly, commas and braces included, because the shorthand is how the morning crew talks. Flag the row, do not fix it silently: a quiet correction today becomes a mystery shortage at the end of the month, and mysteries cost more than flags. The rule is simple to state and hard to keep: one crate, one label, one line in the book, with the block name spelled the same way every single time. If the scale ticket and the notebook differ by more than a kilo, reweigh the bin, write both numbers down, and let the lead decide which one ships.",
+   "topic": "Signage for the farm stand: prices, hours, and cash box rules"
+  },
+  {
+   "item_id": "SYN-010",
+   "recommendation": "Flag the row, do not fix it silently: a quiet correction today becomes a mystery shortage at the end of the month, and mysteries cost more than flags. The rule is simple to state and hard to keep: one crate, one label, one line in the book, with the block name spelled the same way every single time. If the scale ticket and the notebook differ by more than a kilo, reweigh the bin, write both numbers down, and let the lead decide which one ships. Compare each row against the harvest notes before the crate is sealed: counts, weights, and dates must agree, and any disagreement stays visible until a second reader signs it off.",
+   "topic": "End-of-season bin repair list, sorted by urgency and cost"
+  }
+ ],
+ "new_issues": [
+  {
+   "evidence": "When the tally sheet says {\"bins\": 12, \"crew\": \"north\"}, copy it exactly, commas and braces included, because the shorthand is how the morning crew talks. Flag the row, do not fix it silently: a quiet correction today becomes a mystery shortage at the end of the month, and mysteries cost more than flags. The rule is simple to state and hard to keep: one crate, one label, one line in the book, with the block name spelled the same way every single time. If the scale ticket and the notebook differ by more than a kilo, reweigh the bin, write both numbers down, and let the lead decide which one ships. Compare each row against the harvest notes before the crate is sealed: counts, weights, and dates must agree, and any disagreement stays visible until a second reader signs it off. A value that looks like \"42\", true, null, or [1, 2, 3] is still text in this ledger; keep the quotes in the note field so nobody mistakes it for a number later.",
+   "item_id": "SYN-011",
+   "topic": "New issue: the cold-room log, the door alarm, and who resets it"
+  },
+  {
+   "evidence": "The rule is simple to state and hard to keep: one crate, one label, one line in the book, with the block name spelled the same way every single time. If the scale ticket and the notebook differ by more than a kilo, reweigh the bin, write both numbers down, and let the lead decide which one ships. Compare each row against the harvest notes before the crate is sealed: counts, weights, and dates must agree, and any disagreement stays visible until a second reader signs it off. A value that looks like \"42\", true, null, or [1, 2, 3] is still text in this ledger; keep the quotes in the note field so nobody mistakes it for a number later. When the tally sheet says {\"bins\": 12, \"crew\": \"north\"}, copy it exactly, commas and braces included, because the shorthand is how the morning crew talks. Flag the row, do not fix it silently: a quiet correction today becomes a mystery shortage at the end of the month, and mysteries cost more than flags. The rule is simple to state and hard to keep: one crate, one label, one line in the book, with the block name spelled the same way every single time.",
+   "item_id": "SYN-012",
+   "topic": "New issue: market-day cash box counts that never quite match"
+  }
+ ]
+}

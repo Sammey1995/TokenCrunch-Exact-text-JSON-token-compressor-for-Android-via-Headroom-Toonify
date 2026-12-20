@@ -35,3 +35,45 @@ The GNU C Library is free software under the terms of the GNU Lesser General Pub
 ## Other bundled Python packages
 
 Other bundled Python packages (anyio, httpx, httpcore, h11, click, rich, Pygments, markdown-it-py, mdurl, regex, certifi, idna, sniffio, opentelemetry-api, typing_extensions) ship under their respective BSD/MIT/Apache-2.0 licenses; their license files are included in the engine payload's dist-info metadata.
+
+## v1.23 additions and clarifications
+
+### toon2 — modified Toonify 1.6.0 (MIT)
+
+`python/toon2/` is not stock Toonify. It is Toonify 1.6.0 (the `toon`
+package, MIT License, notice above) with this project's documented
+fixes on top (version string `1.6.0+fix001.6` in v1.23): strict
+decoding, quoted keys, named refusals for duplicate keys, lone
+surrogates, and excessive nesting, and the other changes recorded in
+`kotlin/CHANGELOG.md`. The MIT notice above covers the original code;
+the modifications are distributed under the same terms. Frozen
+old-version copies under `python/fixtures/` are test baselines of the
+same lineage.
+
+### Headroom SmartCrusher, Rust/WebAssembly (Apache-2.0)
+
+`js/crusher/` is the SmartCrusher module tree of headroom-core 0.45.0,
+copied verbatim with thin module wiring and one documented port patch
+(a wasm-safe timer for telemetry), compiled to WebAssembly with Rust
+and wasm-bindgen. The built package in `js/crusher/pkg/` is that same
+Apache-2.0 code in compiled form. Full license text:
+`js/crusher/LICENSE`.
+
+### gpt-tokenizer 4.1.2 — MIT License
+
+Copyright (c) 2023-2024 Bazyli Brzoska. Vendored under
+`js/vendor/gpt-tokenizer/` (cl100k_base encoding only) as the
+JavaScript token counter, proven token-ID-exact against tiktoken
+0.14.0. Full license text and vendoring notes:
+`js/vendor/gpt-tokenizer/LICENSE` and `VENDORED.md`. The cl100k_base
+rank data is the vocabulary published with tiktoken (MIT, above);
+common words and names appearing in that vocabulary are standard
+tokenizer data, not project content.
+
+### What is not in this repository
+
+The embedded CPython payload, native libraries, and the APK signing
+keystore are not published here. The CPython, glibc, and bundled
+Python package notices above describe the release APK's contents; the
+payload's own `NOTICE.txt` should be checked against this file before
+an APK release.

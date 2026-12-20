@@ -1,0 +1,5 @@
+lines[4]:
+  - "true"
+  - "False"
+  - "NULL"
+  - "null"

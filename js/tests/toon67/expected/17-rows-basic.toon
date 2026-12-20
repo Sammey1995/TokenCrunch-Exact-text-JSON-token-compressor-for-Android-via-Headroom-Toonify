@@ -1,0 +1,4 @@
+rows[2]{name,age,@v2}:
+  @tags {"age":[7,7]}
+  alex,"""25"""
+  jordan,"""28"""

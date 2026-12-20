@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TokenCrunch app manifest.
+     No INTERNET permission on purpose: the app works fully offline
+     (the tiktoken rank table ships in assets), so Android itself
+     guarantees it cannot phone home. Storage goes through the Storage
+     Access Framework pickers, so no broad storage permission either.
+     Version note (Dec 8, 2026): this build was first produced as
+     versionName 1.13 and relabeled 1.14 the same morning at
+     the author's direction; versionCode was already 14 and stays 14.
+     v1.15 (Dec 8, 2026): versionCode 15 — carries the stale-output-
+     tree fix and the createDocument MIME-type fix.
+     v1.16 (Dec 10, 2026): versionCode 16 — carries the recovery-proof
+     fix for crusher tables wrapped inside a JSON document (the
+     FAILED-VERIFY-HEADROOM on redundant JSON from the Android 17
+     test matrix); engine-only change, no UI changes.
+     v1.17 (Dec 10, 2026): versionCode 17 — carries the recovery-proof
+     fix for explicit JSON nulls inside a crushed array (the decoder
+     now honors the encoder's quoting contract: a bare null cell is
+     JSON null, a quoted null cell is the string); engine-only
+     change, no UI changes.
+     v1.18 (Dec 11, 2026): versionCode 18 — carries the recovery-proof
+     support for mixed-type (json) crusher columns: the decoder now
+     reads json-typed cells under the encoder's measured contract
+     (bare JSON literals and containers, JSON-formed strings,
+     quoting-strictness guards), so arrays whose columns mix JSON
+     types verify instead of failing closed; engine-only change,
+     no UI changes.
+     v1.19 (Dec 15, 2026): versionCode 19 — carries the FIX-001
+     TOON tabular format v2: the TOON stage runs on the vendored
+     toon2 package (Toonify 1.6.0 + the tagged tabular extension),
+     so arrays whose columns mix JSON types verify instead of
+     failing closed with FAILED-VERIFY-TOON; inputs v1 already
+     carried keep byte-identical output; engine-only change,
+     no UI changes.
+     v1.20 (Dec 17, 2026): versionCode 20 — engine toon2
+     1.6.0+fix001.3: FIX-044 header-unsafe tabular keys, FIX-049
+     numeric strings, FIX-050 deep lists, FIX-051 CR/control/NUL,
+     FIX-053 numeric grammar/FEFF/small floats, and FIX-026 (the
+     selftest names the vendored engine actually running). The
+     794,748 B enginecode.zip backup that rode in v1.19's assets is
+     dropped. The Kotlin TOON preview port is NOT yet ported to these
+     fixes, so its parity-gate corpus now carries cases for them:
+     the gate, not hope, decides whether previews may be trusted,
+     and the write path always ran the embedded engine anyway.
+     v1.21 (Dec 17, 2026): versionCode 21 - engine toon2
+     1.6.0+fix001.4, the author's "Ship tag-8 in the next build":
+     FIX-063 sparse tables (v2 tag 8 = key absent; old decoders
+     refuse tag-8 text loudly, never misread it), FIX-070
+     byte-identical speedup, FIX-054 BOM/strict JSONL/named
+     encoding and non-finite refusals with an explicit-null result
+     schema, FIX-059 re-encode hardening (decoder unconsumed-input
+     rejection deliberately not in this build), FIX-066 minified
+     JSON opt-in only and default off (this UI never sends the
+     flag), FIX-073 gate tests. Kotlin: null-safe schema reads,
+     input_format/output_form carried and honoured for naming, and
+     four proven tag-8/JSONL-list parity-gate cases - the stock v1
+     Kotlin encoder stays unadmitted, there is no Kotlin TOON
+     decoder, and the embedded engine does every encode and write.
+     The versions line now names toon2 beside the stock alias.
+     v1.22 (Dec 17, 2026): versionCode 22 - engine toon2
+     1.6.0+fix001.5, the author's picks that night: FIX-059 complete
+     (the strict decoder rejects unconsumed input - phantom rows,
+     extra cells, blank lines past one final terminator, duplicate
+     keys), quoted keys for colon/newline/edge-whitespace keys behind
+     one @toon-quoted-keys[0]{@v3}: marker that fix001.4 decoders
+     refuse loudly, safe automatic UTF-16 (BOM only, strict,
+     byte-identical re-encode, input_encoding recorded, no wire
+     change; exact original formatting is not in the TOON and not
+     claimed), and FIX-076 death-aware engine waiting in Kotlin
+     (a dead worker is reported in about a second as engine-died
+     with its exit code, never as a 120 s timeout; one restart, a
+     sent file job is never silently re-run). The .code-v22 stamp
+     re-extracts the engine on upgrade, per FIX-075.
+     v1.23 (Dec 18-19, 2026): versionCode 23,
+     engine toon2 1.6.0+fix001.6, the author's panel improvements:
+     FIX-075 content-hash extraction (actual extracted bytes vs the
+     bundled zip, staging + atomic promotion, stamp last - the
+     versionCode stamp is gone), atomic output publish, 200-level
+     depth cap, -0.0 sign kept, control keys quoted, duplicate-key
+     and lone-surrogate named refusals, sparse bailout. No new wire
+     syntax; minified JSON stays opt-in off.
+     Dec 19, 2026 additions under the same 1.23/23/fix001.6 numbers
+     (safe because v1.23 was never built or shipped before Dec 19;
+     comment completed before the first build so this manifest does
+     not understate the APK): UTF-16 BOM-only InputDecode, 0310
+     EstimateGuard (a slow old estimate never paints a newer
+     selection), 0337 frozen fixture, packets P1-P12 (0518 header-
+     bait quoting, 0519 empty key, 0212 root-scalar refusal,
+     0186/0468/0469 decoder refusals, 0335 TOON-stage measurement,
+     Kotlin SAF/rotation/notification/idle-only hooks). Known lows
+     0534/0535/0537/0538/0582/0583/0608 remain open by decision -
+     see CHANGELOG.md. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.samuelfalk.compressor"
+    android:versionCode="23"
+    android:versionName="1.23">
+
+    <uses-sdk
+        android:minSdkVersion="29"
+        android:targetSdkVersion="35" />
+
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:label="TokenCrunch"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@android:style/Theme.Material"
+        android:extractNativeLibs="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".LicensesActivity"
+            android:exported="false" />
+
+        <service
+            android:name=".BatchService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+    </application>
+</manifest>

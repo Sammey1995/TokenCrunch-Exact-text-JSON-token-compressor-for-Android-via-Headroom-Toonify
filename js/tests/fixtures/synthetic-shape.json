@@ -1,0 +1,245 @@
+{
+ "consult": "synthetic shape of the Dec 15 live failure (mixed-type items); no live brief vendored",
+ "items": [
+  {
+   "id": "ITEM-0",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": {
+    "a": 1
+   },
+   "note": 0,
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-1",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": [
+    1,
+    2
+   ],
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-2",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": "42",
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-3",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": 42,
+   "note": 3,
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-4",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": true,
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-5",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": null,
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-6",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": "",
+   "note": 6,
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-7",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": 0.5,
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-8",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": {
+    "a": 1
+   },
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-9",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": [
+    1,
+    2
+   ],
+   "note": 9,
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-10",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": "42",
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-11",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": 42,
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-12",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": true,
+   "note": 12,
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-13",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": null,
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-14",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": "",
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-15",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": 0.5,
+   "note": 15,
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-16",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": {
+    "a": 1
+   },
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-17",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": [
+    1,
+    2
+   ],
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-18",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": "42",
+   "note": 18,
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-19",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": 42,
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-20",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": true,
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-21",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": null,
+   "note": 21,
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-22",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": "",
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-23",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": 0.5,
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-24",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": {
+    "a": 1
+   },
+   "note": 24,
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-25",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": [
+    1,
+    2
+   ],
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-26",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": "42",
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-27",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": 42,
+   "note": 27,
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-28",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": true,
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  },
+  {
+   "id": "ITEM-29",
+   "title": "Synthetic mixed type row for the tabular v2 gate",
+   "val": null,
+   "note": "42",
+   "reason": "A reasonably long rationale string, with commas, so compression has something real to do."
+  }
+ ],
+ "new_issues": [
+  {
+   "id": "N1",
+   "val": "42"
+  },
+  {
+   "id": "N2",
+   "val": 42
+  }
+ ]
+}
